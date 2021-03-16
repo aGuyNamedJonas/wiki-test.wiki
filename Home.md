@@ -1,5 +1,5 @@
 # Welcome to the Axel Springer Tech content DB
-On these pages, you can find resources for everyone of our _community channels_. Test
+On these pages, you can find resources for everyone of our _community channels_.
 
-
-[Open #as-tech-ios on Slack](https://slack.com/app_redirect?channel=as-tech-ios)
+# `#as-tech-ios`
+[![alt text](https://img.shields.io/static/v1?style=for-the-badge&label=TechChat%20(Slack)&message=%23as-tech-ios&color=4A154B&logo=slack "Logo Title Text 1")](https://slack.com/app_redirect?channel=as-tech-ios)
